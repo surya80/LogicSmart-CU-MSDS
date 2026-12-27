@@ -1,0 +1,3 @@
+Live Chromium navigation to localhost blocked by environment administrator. HTTP endpoints were tested using Python urllib.
+Captured actual HTTP responses were rendered offline in Chromium, without navigation. Dashboard text verified and screenshots captured.
+Interactive browser file picker and form submission were not tested in this environment; XLSX/CSV POST endpoints passed direct HTTP tests.

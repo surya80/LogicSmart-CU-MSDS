@@ -1,0 +1,16 @@
+T01 compatible allocation,PASS
+T02 known route 20 km and 16 kg,PASS
+T03 unavailable vehicle,PASS
+T04 overweight,PASS
+T05 minimum vehicle class,PASS
+T06 insufficient shift,PASS
+T07 invalid numeric,PASS
+T08 invalid controls,PASS
+T09 missing matrix edge,PASS
+T10 all routes independently recomputed and constraints satisfied,PASS
+T11 full data conservation,PASS
+T15 XLSX and CSV input parity,PASS
+T12 malformed CSV rejected,PASS
+T13 duplicate ID rejected,PASS
+T14 deterministic repeated run,PASS
+Total: 15 passed

@@ -1,0 +1,14 @@
+/?days=30&speed=35: HTTP 200 (expected 200) PASS
+/health: HTTP 200 (expected 200) PASS
+/?days=0: HTTP 400 (expected 400) PASS
+/routes?days=30&speed=35: HTTP 200 (expected 200) PASS
+Route export byte-for-byte matches batch output PASS
+/upload: HTTP 200 (expected 200) PASS
+/upload: HTTP 200 (expected 200) PASS
+XLSX upload reproduces default KPIs PASS
+/upload: HTTP 400 (expected 400) PASS
+Malformed XLSX rejected PASS
+/upload: HTTP 200 (expected 200) PASS
+CSV upload reproduces default KPIs PASS
+/upload: HTTP 400 (expected 400) PASS
+Malformed CSV rejected PASS
